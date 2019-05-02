@@ -13,3 +13,5 @@
 
 * Given 2 DNA strings s and t, return all locations of t as a substring of s
 
+# solution
+* https://github.com/brainstormz/Genome/blob/master/src/DNAMotif.java
